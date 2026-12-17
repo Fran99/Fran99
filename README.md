@@ -2,7 +2,7 @@
 
 **Senior Software Engineer · Montevideo, Uruguay**
 
-Senior Software Engineer with 10+ years of experience building APIs and SaaS products with TypeScript, Node.js, and React. Current focus on cloud and applied AI.
+Senior Software Engineer with 15+ years of experience building APIs and SaaS products with TypeScript, Node.js, and React. Current focus on cloud and applied AI.
 
 ## Tech stack
 
